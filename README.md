@@ -6,7 +6,7 @@ Assoc. Prof. Dr. Thacha Lawanna · International College of Digital Innovation, 
 
 | Chapter | Learning material |
 | --- | --- |
-| 1 | To be added |
+| 1 | [Introduction to Design Thinking — Interactive lesson](https://chapter-1-design-thinking-888313.adthalwn.chatgpt.site/) |
 | 2 | To be added |
 | 3 | To be added |
 | 4 | [Empathy and User-Centricity — Interactive lesson](https://chapter-4-empathy-classroom.adthalwn.chatgpt.site/) |
@@ -20,4 +20,4 @@ Assoc. Prof. Dr. Thacha Lawanna · International College of Digital Innovation, 
 | 12 | To be added |
 | 13 | To be added |
 
-Open Chapter 4 in your browser on a phone, tablet, or computer. Personal edits are saved in the same browser. Use **Download HTML** to keep a copy.
+Open an interactive chapter in your browser on a phone, tablet, or computer. Personal edits are saved in the same browser. Use **Download HTML** to keep a copy.
