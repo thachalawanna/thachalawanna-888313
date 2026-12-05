@@ -1,0 +1,23 @@
+# 888313 · Design Thinking in Digital Transformation
+
+Assoc. Prof. Dr. Thacha Lawanna · International College of Digital Innovation, Chiang Mai University
+
+## Course chapters
+
+| Chapter | Learning material |
+| --- | --- |
+| 1 | To be added |
+| 2 | To be added |
+| 3 | To be added |
+| 4 | [Empathy and User-Centricity — Interactive lesson](https://chapter-4-empathy-classroom.adthalwn.chatgpt.site/) |
+| 5 | To be added |
+| 6 | To be added |
+| 7 | To be added |
+| 8 | To be added |
+| 9 | To be added |
+| 10 | To be added |
+| 11 | To be added |
+| 12 | To be added |
+| 13 | To be added |
+
+Open Chapter 4 in your browser on a phone, tablet, or computer. Personal edits are saved in the same browser. Use **Download HTML** to keep a copy.
