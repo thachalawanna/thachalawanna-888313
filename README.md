@@ -7,8 +7,8 @@ Assoc. Prof. Dr. Thacha Lawanna · International College of Digital Innovation, 
 | Chapter | Learning material |
 | --- | --- |
 | 1 | [Introduction to Design Thinking — Interactive lesson](https://chapter-1-design-thinking-888313.adthalwn.chatgpt.site/) |
-| 2 | To be added |
-| 3 | To be added |
+| 2 | [Digital Landscape — Interactive lesson](https://chapter-2-digital-landscape-888313.adthalwn.chatgpt.site/) |
+| 3 | [Business Goals and Challenges — Interactive lesson](https://chapter-3-business-goals-888313.adthalwn.chatgpt.site/) |
 | 4 | [Empathy and User-Centricity — Interactive lesson](https://chapter-4-empathy-classroom.adthalwn.chatgpt.site/) |
 | 5 | To be added |
 | 6 | To be added |
